@@ -2,7 +2,7 @@
 
 A simulated stock exchange written in C++. Users can send orders to buy or sell a stock, and the program pairs up buyers and sellers whose prices match, just like a real exchange. For example, if person A wants to sell 100 shares at $100 and person B wants to buy 50 shares at $100, the program makes the trade: 50 shares change hands at $100, and the other 50 wait for the next buyer. You can try it in your browser. It is a simulation, so fake traders will populate the exhange, but you can contribute as well with your own orders and purchases.
 
-**Live demo:** `enter here`
+**Live demo:** `https://5jayarama.github.io/stock-exchange-simulator/`
 
 ## What it does
 
